@@ -1,68 +1,62 @@
-Currently only [snapshot builds](https://oss.sonatype.org/content/repositories/snapshots/in/dragonbra/javasteam/1.0.0-SNAPSHOT/) are available on Sonatype's snapshot repository. You just have to add the library as a gradle/maven dependency.
+Currently only [snapshot builds](https://oss.sonatype.org/content/repositories/snapshots/in/dragonbra/javasteam/1.0.0-SNAPSHOT/) are available on Sonatype's snapshot repository.
 
-### Gradle
+If you get a `java.security.InvalidKeyException: Illegal key size or default parameters` exception when trying to encrypt a message you need to download the [Unlimited Strength Jurisdiction Policy Files](http://www.oracle.com/technetwork/java/javase/downloads/jce8-download-2133166.html) and place them under `${java.home}/jre/lib/security/`. See [this stackoverflow question](https://stackoverflow.com/questions/6481627/java-security-illegal-key-size-or-default-parameters).
 
+**1. Add the snapshot repository to your build.**
+
+Gradle
 ```groovy
 repositories {
     maven {
         url 'https://oss.sonatype.org/content/repositories/snapshots/'
     }
 }
-
-dependencies {
-    compile 'org.bouncycastle:bcprov-jdk15on:1.59'
-    compile 'in.dragonbra:javasteam:1.0.0-SNAPSHOT'
-}
 ```
 
-#### Android
+Maven
+```xml
+<repository>
+  <id>snapshots-repo</id>
+  <url>https://oss.sonatype.org/content/repositories/snapshots/</url>
+</repository>
+```
 
+**2. Add the JavaSteam dependency to your project.**
+
+Gradle
 ```groovy
-dependencies {
-    compile 'com.madgag.spongycastle:prov:1.58.0.0'
-    compile 'in.dragonbra:javasteam:1.0.0-SNAPSHOT'
-}
+implementation 'in.dragonbra:javasteam:1.0.0-SNAPSHOT'
 ```
 
-### Maven
-
+Maven
 ```xml
-<repositories>
-  <repository>
-    <id>snapshots-repo</id>
-    <url>https://oss.sonatype.org/content/repositories/snapshots/</url>
-  </repository>
-</repositories>
-
-<dependencies>
-  <dependency>
-    <groupId>org.bouncycastle</groupId>
-    <artifactId>bcprov-jdk15on</artifactId>
-    <version>1.59</version>
-  </dependency>
-  <dependency>
-    <groupId>in.dragonbra</groupId>
-    <artifactId>javasteam</artifactId>
-    <version>1.0.0-SNAPSHOT</version>
-  </dependency>
-</dependencies>
+<dependency>
+  <groupId>in.dragonbra</groupId>
+  <artifactId>javasteam</artifactId>
+  <version>1.0.0-SNAPSHOT</version>
+</dependency>
 ```
 
-#### Android
+**3. Add the appropriate cryptography dependency to your project. JavaSteam depends on this.**
 
+Gradle
+```groovy
+implementation 'org.bouncycastle:bcprov-jdk15on:1.59'  // NON-ANDROID ONLY
+implementation 'com.madgag.spongycastle:prov:1.58.0.0' // ANDROID ONLY
+```
+
+Maven
 ```xml
-<dependencies>
-  <dependency>
+<dependency> <!-- NON-ANDROID ONLY -->
+  <groupId>org.bouncycastle</groupId>
+  <artifactId>bcprov-jdk15on</artifactId>
+  <version>1.59</version>
+</dependency>
+<dependency> <!-- ANDROID ONLY -->
     <groupId>com.madgag.spongycastle</groupId>
     <artifactId>prov</artifactId>
     <version>1.58.0.0</version>
-  </dependency>
-  <dependency>
-    <groupId>in.dragonbra</groupId>
-    <artifactId>javasteam</artifactId>
-    <version>1.0.0-SNAPSHOT</version>
-  </dependency>
-</dependencies>
+</dependency>
 ```
 
 Or just download the binary files and include them in your project.
