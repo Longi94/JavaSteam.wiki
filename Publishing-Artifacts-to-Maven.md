@@ -12,6 +12,8 @@ Snapshots do not need to be released.
 * Run `./gradlew clean build`
 * Then run `./gradlew publishToSonatype` **or** `./gradlew publishToSonatype closeAndReleaseSonatypeStagingRepository`
 
+If you choose `./gradlew publishToSonatype closeAndReleaseSonatypeStagingRepository`, this will close and release it automatically. 
+
 If you choose `./gradlew publishToSonatype`, then finish the following:
 
 *  Go to https://oss.sonatype.org/ and log in.
