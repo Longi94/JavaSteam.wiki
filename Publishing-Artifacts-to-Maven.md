@@ -1,5 +1,18 @@
-1. Run `./gradlew uploadArchives`
-2. Go to https://oss.sonatype.org/ and log in.
-3. Go to `Staging repositories`
-4. Select repo and **close**.
-5. Once checking requirements is done, (refresh, )select and **release** it.
+# SNAPSHOT
+* Checkout master branch
+* Run `./gradlew clean build`
+* Then run `./gradlew publishToSonatype`
+
+Snapshots do not need to be released. 
+
+# RELEASE 
+* Checkout master branch
+* Run `./gradlew clean build`
+* Then run `./gradlew publishToSonatype` **or** `./gradlew publishToSonatype closeAndReleaseSonatypeStagingRepository`
+
+If you choose `./gradlew publishToSonatype`, then finish the following:
+
+*  Go to https://oss.sonatype.org/ and log in.
+*  Go to `Staging repositories`
+*  Select repo and **close**.
+*  Once checking requirements is done, (refresh, )select and **release** it.
