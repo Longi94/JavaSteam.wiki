@@ -8,6 +8,7 @@ Snapshots do not need to be released.
 
 # RELEASE 
 * Checkout master branch
+* Make sure to remove `-SNAPSHOT` from the version number
 * Run `./gradlew clean build`
 * Then run `./gradlew publishToSonatype` **or** `./gradlew publishToSonatype closeAndReleaseSonatypeStagingRepository`
 
