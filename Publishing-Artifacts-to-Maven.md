@@ -1,5 +1,6 @@
 # SNAPSHOT
 * Checkout master branch
+* Add `-SNAPSHOT` to the version number
 * Run `./gradlew clean build`
 * Then run `./gradlew publishToSonatype`
 
