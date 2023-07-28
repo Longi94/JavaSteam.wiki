@@ -6,7 +6,7 @@ Simply run `./gradlew generateProto generateSteamLanguage` to generate a new cop
 
 ## Working with Protobufs 
 
-Sometimes if your IDE; for example IntelliJ, is not recognizing imports generated from protobufs, this could be a result of the IDE enforcing a file size limit with it's code-completion aid system. Increasing the default size limit and rebooting the IDE should allow it to parse through the protobuf files as they can be quite large and size and line count. 
+Sometimes if your IDE; for example IntelliJ, is not recognizing imports generated from protobufs, this could be a result of the IDE enforcing a file size limit with it's code-completion aid system. Increasing the default size limit and rebooting the IDE should allow it to parse through the protobuf files as they can be large in file size and line count.
 
 For example, using JetBrains IntelliJ, this can be adjusted by doing the following: 
 1. Help > Edit Custom Properties
