@@ -1,4 +1,4 @@
-Currently only [snapshot builds](https://oss.sonatype.org/content/repositories/snapshots/in/dragonbra/javasteam/1.0.0-SNAPSHOT/) are available on Sonatype's snapshot repository.
+Currently only [snapshot builds](https://oss.sonatype.org/content/repositories/snapshots/in/dragonbra/javasteam/) are available on Sonatype's snapshot repository.
 
 If you get a `java.security.InvalidKeyException: Illegal key size or default parameters` exception when trying to encrypt a message you need to download the [Unlimited Strength Jurisdiction Policy Files](http://www.oracle.com/technetwork/java/javase/downloads/jce8-download-2133166.html) and place them under `${java.home}/jre/lib/security/`. See [this stackoverflow question](https://stackoverflow.com/questions/6481627/java-security-illegal-key-size-or-default-parameters).
 
@@ -25,7 +25,7 @@ Maven
 
 Gradle
 ```groovy
-implementation 'in.dragonbra:javasteam:1.0.0-SNAPSHOT'
+implementation 'in.dragonbra:javasteam:1.6.0-SNAPSHOT'
 ```
 
 Maven
@@ -33,24 +33,24 @@ Maven
 <dependency>
   <groupId>in.dragonbra</groupId>
   <artifactId>javasteam</artifactId>
-  <version>1.0.0-SNAPSHOT</version>
+  <version>1.6.0-SNAPSHOT</version>
 </dependency>
 ```
 
 **3. Add the appropriate cryptography dependency to your project. JavaSteam depends on this.**
 
-Gradle
+Gradle (Choose one)
 ```groovy
-implementation 'org.bouncycastle:bcprov-jdk15on:1.59'  // NON-ANDROID ONLY
+implementation 'org.bouncycastle:bcprov-jdk15on:1.70'  // ANDROID OR NON-ANDROID
 implementation 'com.madgag.spongycastle:prov:1.58.0.0' // ANDROID ONLY
 ```
 
-Maven
+Maven (Choose one)
 ```xml
-<dependency> <!-- NON-ANDROID ONLY -->
+<dependency> <!-- ANDROID OR NON-ANDROID-->
   <groupId>org.bouncycastle</groupId>
   <artifactId>bcprov-jdk15on</artifactId>
-  <version>1.59</version>
+  <version>1.70</version>
 </dependency>
 <dependency> <!-- ANDROID ONLY -->
     <groupId>com.madgag.spongycastle</groupId>
