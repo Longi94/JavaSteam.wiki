@@ -15,7 +15,7 @@ Snapshots are located [here](https://central.sonatype.com/service/rest/repositor
 
 **3. Add the appropriate cryptography dependency to your project. JavaSteam depends on this.**
 
-- JVM or Android: `org.bouncycastle:bcprov-jdk15on:x.yy`
+- JVM or Android: `org.bouncycastle:bcprov-jdk18on:x.yy`
 - Android: `com.madgag.spongycastle:prov:1.58.0.0` (Spongycastle isn't updated anymore)
 
 # Unlimited Strength Jurisdiction Policy Files
