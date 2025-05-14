@@ -1,4 +1,4 @@
-# Download
+# Implementation
 Library information can be found here [Maven Central](https://central.sonatype.com/search?q=javasteam) or [MVN Repository](https://mvnrepository.com/artifact/in.dragonbra)
 
 Snapshots are located [here](https://central.sonatype.com/service/rest/repository/browse/maven-snapshots/in/dragonbra/).
