@@ -10,8 +10,8 @@ Snapshots are located [here](https://central.sonatype.com/service/rest/repositor
 
 **2. Add the JavaSteam dependency to your project.**
 
-- Releases: `in.dragonbra:javasteam:x.y.z-SNAPSHOT`
-- Snapshot: `in.dragonbra:javasteam:x.y.z`
+- Releases: `in.dragonbra:javasteam:x.y.z`
+- Snapshot: `in.dragonbra:javasteam:x.y.z-SNAPSHOT`
 
 **3. Add the appropriate cryptography dependency to your project. JavaSteam depends on this.**
 
