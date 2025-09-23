@@ -8,5 +8,5 @@ If you are feeling more adventurous here are some other open-source projects usi
 * [Vapulla](https://github.com/Longi94/Vapulla) by [Longi94](https://github.com/Longi94). An alternative instant messaging application for Android with extra features.
 * [UpdogFarmer](https://github.com/steevp/UpdogFarmer) by [steevp](https://github.com/steevp). A Steam Trading Card farmer for Android.
 * [Pluvia](https://github.com/oxters168/Pluvia) by [oxters168](https://github.com/oxters168) and [LossyDragon](https://github.com/LossyDragon). A Lightweight unofficial Steam client for Android.
-* [GameNative](https://github.com/utkarshdalal/GameNative) a fork of [Pluvia](https://github.com/oxters168/Pluvia). A Lightweight unofficial Steam client for Android
+* [GameNative](https://github.com/utkarshdalal/GameNative) by [Utkarsh Dalal](https://github.com/utkarshdalal) A fork of [Pluvia](https://github.com/oxters168/Pluvia). A Lightweight unofficial Steam client for Android
 * [Lumbot](https://github.com/Slaynash/Lumbot/tree/main/src/slaynash/lum/bot/steam) by [Slaynash](https://github.com/Slaynash) and [rakosi2].(https://github.com/rakosi2). A Discord bot tracking game updates. 
