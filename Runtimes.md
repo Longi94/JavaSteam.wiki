@@ -35,4 +35,4 @@ Java developers: Almost all public methods or classes should behave as usual.
 
 Kotlin developers: Helper methods are always a plus to add. Public static methods should always have `@JvmStatic`. The use of `@JvmField` is discouraged. 
 
-Android devleopers: Compat methods are found [here](https://github.com/Longi94/JavaSteam/tree/master/src/test/java/in/dragonbra/javasteam/util/compat). Older API and certain devices may have issues, and workarounds are implemented here to be used in the main code. 
+Android devleopers: Compat methods are found [here](https://github.com/Longi94/JavaSteam/tree/master/src/main/java/in/dragonbra/javasteam/util/compat). Older API and certain devices may have issues, and workarounds are implemented here to be used in the main code. 
